@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #111;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  text-align: center;
+}
+
+#letra {
+  font-size: 10rem;
+  margin: 20px 0;
+}
+
+.botoes button {
+  margin: 10px;
+  padding: 15px 25px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#status {
+  margin-top: 20px;
+  color: #aaa;
+}
